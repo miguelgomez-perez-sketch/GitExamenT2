@@ -34,4 +34,11 @@ public class Calculadora {
     public void setNum2(double num2) {
         this.num2 = num2;
     }
+        public double multiplica() {
+        return num1 * num2;
+    }
+
+    public double divide() {
+        return num1 / num2;
+    }
 }
