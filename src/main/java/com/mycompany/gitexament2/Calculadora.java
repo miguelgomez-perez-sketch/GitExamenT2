@@ -41,4 +41,11 @@ public class Calculadora {
     public double divide() {
         return num1 / num2;
     }
+    public double suma() {
+    return num1 + num2;
+}
+
+public double resta() {
+    return num1 - num2;
+}
 }
